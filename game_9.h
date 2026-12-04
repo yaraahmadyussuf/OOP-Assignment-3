@@ -10,6 +10,7 @@ class game_9 : public bgf::Board<int>
 {
     private:
         bool used_numbers[10];
+        int current_player = 1;
     public:
         game_9();
         virtual bool update_board(const bgf::Move<int>& move) override;
