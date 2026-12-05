@@ -1,12 +1,12 @@
-#include "game_9.h"
+#include "numerical.h"
 
-game_9::game_9() : bgf::Board<int>(3,3){
+numericalboard::numericalboard() : bgf::Board<int>(3,3){
     for (int i = 0; i < 10; i++){
         used_numbers[i] = false;
     }
 }
 
- bool game_9::update_board(const bgf::Move<int>& move){
+ bool numericalboard::update_board(const bgf::Move<int>& move){
     int x = move.get_x(), y = move.get_y();
     int number = move.get_symbol();
     if(! in_bounds(x,y)){
@@ -39,7 +39,7 @@ game_9::game_9() : bgf::Board<int>(3,3){
 
 }
 
-bool game_9::is_win(const bgf::Player<int>& player) const{
+bool numericalboard::is_win(const bgf::Player<int>& player) const{
     for (int i = 0; i < 3; i++){
         if(get_cell(i,0) != 0 &&
             get_cell(i,1) != 0 &&
@@ -71,14 +71,14 @@ bool game_9::is_win(const bgf::Player<int>& player) const{
     return false;
 }
 
-bool game_9::is_draw(const bgf::Player<int>& player) const{
+bool numericalboard::is_draw(const bgf::Player<int>& player) const{
     if(n_moves == 9 && !is_win(player)){
         return true;
     }
     return false;
 }
 
-vector<bgf::Move<int>> game_9::get_valid_moves(int symbol) const {
+vector<bgf::Move<int>> numericalboard::get_valid_moves(int symbol) const {
     vector<bgf::Move<int>> moves;
     for (int i = 0; i < 3; i++) {
         for (int j = 0; j < 3; j++) {
