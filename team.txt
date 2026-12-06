@@ -1,0 +1,25 @@
+SECTION- S31, S32
+GITHUB- https://github.com/yaraahmadyussuf/OOP-Assignment-3
+
+MEMBER 1- Yara Ahmed Yussuf 20250727 —
+Group Game 9: Board Rules + Task 1 UML
+​Implemented Game 9 Board : public bgf::Board<T> (rules, win/draw checks, get_valid_moves())
+​Created the Task 1 UML diagram of the framework and XO classes.
+
+
+​MEMBER 2- Ganna Bassem Mohamed 20250149 — 
+Group Game 9: ConsoleUI + Task 1 Explanation
+​Implemented Game 9 ConsoleUI : public bgf::ConsoleUI<T> (input handling, board rendering if customized)
+​Wrote the Task 1 explanation of how the framework was extended for console and GUI versions.
+
+
+​MEMBER 3- Ziad Hassan Mohamed 20250246 —
+Group Game 11: Board Rules + Game Snapshots & Edge-Case Testing
+​Implemented Game 11 Board : public bgf::Board<T> (rules, win/draw checks, get_valid_moves())
+​Tested both group games and captured console screenshots for the report.
+
+
+​MEMBER 4- Salma Hussam Moneer 20250870 — 
+Group Game 11: ConsoleUI + Unified Menu (main.cpp) + Report & Zip
+​Implemented Game 11 ConsoleUI : public bgf::ConsoleUI<T>
+​Created main.cpp menu. ​Compiled the Part 1 PDF report, created team.txt, and built the .zip folder.
