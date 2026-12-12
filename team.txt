@@ -1,25 +1,46 @@
 SECTION- S31, S32
 GITHUB- https://github.com/yaraahmadyussuf/OOP-Assignment-3
+EXPLANATION VIDEO LINK- 
+GUI VIDEO LINK- 
+ZIP FOLDER- 
 
 MEMBER 1- Yara Ahmed Yussuf 20250727 —
-Group Game 9: Board Rules + Task 1 UML
-​Implemented Game 9 Board : public bgf::Board<T> (rules, win/draw checks, get_valid_moves())
-​Created the Task 1 UML diagram of the framework and XO classes.
-
+PART 1 TASKS- Group Game 9: Board Rules + Task 1 UML
+              ​Implemented Game 9 Board : public bgf::Board<T> (rules, win/draw checks, get_valid_moves())
+              ​Created the Task 1 UML diagram of the framework and XO classes.
+PART 2 TASKS- Implemented individual games 5 & 6 + Smart AI for both.
+              Co-developed the GUI with member 2.
+              Took snapshots and documented implementation and OOP principles of both individual games.
+              Reviewed member 4's code and wrote 10 specific improvements for the report.
+              
 
 ​MEMBER 2- Ganna Bassem Mohamed 20250149 — 
-Group Game 9: ConsoleUI + Task 1 Explanation
-​Implemented Game 9 ConsoleUI : public bgf::ConsoleUI<T> (input handling, board rendering if customized)
-​Wrote the Task 1 explanation of how the framework was extended for console and GUI versions.
-
+PART 1 TASKS- Group Game 9: ConsoleUI + Task 1 Explanation
+              ​Implemented Game 9 ConsoleUI : public bgf::ConsoleUI<T> (input handling, board rendering if customized)
+              ​Wrote the Task 1 explanation of how the framework was extended for console and GUI versions.
+PART 2 TASKS- Implemented individual games 1 & 2 + Smart AI for both.
+              Co-developed the GUI with member 1.
+              Took snapshots and documented implementation and OOP principles of both individual games.
+              Reviewed member 3's code and wrote 10 specific improvements for the report.
 
 ​MEMBER 3- Ziad Hassan Mohamed 20250246 —
-Group Game 11: Board Rules + Game Snapshots & Edge-Case Testing
-​Implemented Game 11 Board : public bgf::Board<T> (rules, win/draw checks, get_valid_moves())
-​Tested both group games and captured console screenshots for the report.
-
+PART 1 TASKS- Group Game 11: Board Rules + Game Snapshots & Edge-Case Testing
+              ​Implemented Game 11 Board : public bgf::Board<T> (rules, win/draw checks, get_valid_moves())
+              ​Tested both group games and captured console screenshots for the report.
+PART 2 TASKS- Implemented individual games 3 & 4 + Smart AI for both.
+              Recorded & edited the code walkthrough video.
+              Implemented board rules for group game 13 + took snapshots.
+              Took snapshots and documented implementation and OOP principles of both individual games.
+              Reviewed member 1's code and wrote 10 specific improvements for the report.
 
 ​MEMBER 4- Salma Hussam Moneer 20250870 — 
-Group Game 11: ConsoleUI + Unified Menu (main.cpp) + Report & Zip
-​Implemented Game 11 ConsoleUI : public bgf::ConsoleUI<T>
-​Created main.cpp menu. ​Compiled the Part 1 PDF report, created team.txt, and built the .zip folder.
+PART 1 TASKS- Group Game 11: ConsoleUI + Unified Menu (main.cpp) + Report & Zip
+              ​Implemented Game 11 ConsoleUI : public bgf::ConsoleUI<T>
+              ​Created main.cpp menu. ​Compiled the Part 1 PDF report, created team.txt, and built the .zip folder.
+PART 2 TASKS- Implemented individual games 7 & 8 + Smart AI for both.
+              Implemented the unified console menu (main.cpp).
+              Recorded GUI video.
+              Updated team.txt.
+              Took snapshots and documented implementation and OOP principles of both individual games.
+              Reviewed member 2's code and wrote 10 specific improvements for the report.
+              Implemented ConsoleUI for group game 13 + description and challenges.
