@@ -2,6 +2,7 @@
 #include "XO_Game.h"
 #include "numerical.h"
 #include "sus.h"
+#include "four_in_a_row.h"
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -33,6 +34,15 @@ void play_sus() {
     game.run();
 }
 
+void play_four() {
+    auto ui = std::make_shared<FourConsoleUI>();
+    auto board = std::make_shared<fourboard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
@@ -41,6 +51,7 @@ int main() {
                   << "1. Classic X-O (3x3)\n"
                   << "2. Numerical Tic-Tac-Toe\n"
                   << "3. SUS\n"
+                  << "4. Four-in-a-Row\n"
                   << "0. Exit\n"
                   << "Choose a game: ";
 
@@ -70,6 +81,10 @@ int main() {
 
         case 3:
             play_sus();
+            break;
+
+        case 4:
+            play_four();
             break;
 
         default:
