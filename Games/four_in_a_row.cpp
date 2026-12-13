@@ -64,7 +64,6 @@ bool fourboard::undo_move(const bgf::Move<char>& move) {
 bool fourboard::is_win(const bgf::Player<char>& player) const {
     char sym = player.get_symbol();
 
-    // Horizontal check
     for (int r = 0; r < rows; r++) {
         for (int c = 0; c <= columns - 4; c++) {
             if (board[r][c] == sym &&
@@ -76,7 +75,6 @@ bool fourboard::is_win(const bgf::Player<char>& player) const {
         }
     }
 
-    // Vertical check
     for (int r = 0; r <= rows - 4; r++) {
         for (int c = 0; c < columns; c++) {
             if (board[r][c] == sym &&
@@ -88,7 +86,6 @@ bool fourboard::is_win(const bgf::Player<char>& player) const {
         }
     }
 
-    // Diagonal down-right check
     for (int r = 0; r <= rows - 4; r++) {
         for (int c = 0; c <= columns - 4; c++) {
             if (board[r][c] == sym &&
@@ -100,7 +97,6 @@ bool fourboard::is_win(const bgf::Player<char>& player) const {
         }
     }
 
-    // Diagonal up-right check
     for (int r = 3; r < rows; r++) {
         for (int c = 0; c <= columns - 4; c++) {
             if (board[r][c] == sym &&
@@ -121,7 +117,6 @@ bool fourboard::is_draw(const bgf::Player<char>& player) const {
 
 vector<bgf::Move<char>> fourboard::get_valid_moves(char symbol) const {
     vector<bgf::Move<char>> moves;
-    // Order center columns first for stronger alpha-beta pruning
     int col_order[7] = {3, 2, 4, 1, 5, 0, 6};
     for (int idx = 0; idx < 7; idx++) {
         int col = col_order[idx];
@@ -154,12 +149,10 @@ int fourboard::evaluate_window(char c1, char c2, char c3, char c4, char ai_sym) 
 int fourboard::evaluate_board(char ai_sym) const {
     int score = 0;
 
-    // Bonus for controlling the center column
     for (int r = 0; r < rows; r++) {
         if (board[r][3] == ai_sym) score += 4;
     }
 
-    // Score all 4-cell windows
     for (int r = 0; r < rows; r++) {
         for (int c = 0; c <= columns - 4; c++) {
             score += evaluate_window(board[r][c], board[r][c + 1], board[r][c + 2], board[r][c + 3], ai_sym);
@@ -259,8 +252,6 @@ optional<bgf::Move<char>> FourSmartPlayer::choose_move() {
         }
     }
 
-    cout << "\n" << get_name() << " (" << ai_sym << ") drops in column: "
-         << best_move.get_y() << "\n";
     return best_move;
 }
 
@@ -300,7 +291,6 @@ optional<bgf::Move<char>> FourConsoleUI::get_human_move(const bgf::Player<char>&
             cin.clear();
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         } else if (col >= 0 && col <= 6) {
-            // Row is determined automatically by gravity inside update_board()
             return bgf::Move<char>(0, col, symbol);
         }
 

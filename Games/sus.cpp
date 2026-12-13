@@ -195,8 +195,6 @@ optional<bgf::Move<char>> SUSSmartPlayer::choose_move() {
         }
     }
 
-    cout << "\n" << get_name() << " (" << ai_sym << ") plays: "
-         << best_move.get_x() << " " << best_move.get_y() << "\n";
     return best_move;
 }
 
